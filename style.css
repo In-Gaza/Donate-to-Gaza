@@ -385,22 +385,16 @@ main {
 
 .gaza-icon {
     position: absolute;
-    top: -20px;
+    top: 30px;
     right: 30px;
     width: 120px;
     height: 60px;
     border-radius: 20px;
-    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
-    transition: all 0.6s ease;
     z-index: 2;
     object-fit: cover;
-    animation: float 4s ease-in-out infinite;
 }
 
-.gaza-icon:hover {
-    transform: scale(1.2) rotate(10deg);
-    animation: none;
-}
+
 
 /* ===== معرض الصور المتطور ===== */
 .image-gallery {
