@@ -343,19 +343,14 @@ main {
     transition: left 0.8s ease;
 }
 
-.article-card:hover::before {
-    left: 100%;
-}
+
 
 .article-card.visible {
     opacity: 1;
     transform: translateY(0) rotateY(0);
 }
 
-.article-card:hover {
-    transform: translateY(-15px) scale(1.03) rotateY(5deg);
-    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.2);
-}
+
 
 .article-card h1 {
     font-size: 2.5rem;
@@ -376,9 +371,7 @@ main {
     transition: width 0.8s ease;
 }
 
-.article-card:hover h1::after {
-    width: 100%;
-}
+
 
 .article-card p {
     font-size: 1.2rem;
@@ -388,9 +381,7 @@ main {
     transition: transform 0.3s ease;
 }
 
-.article-card:hover p {
-    transform: translateX(10px);
-}
+
 
 .gaza-icon {
     position: absolute;
@@ -437,10 +428,7 @@ main {
     transform: translateY(0) scale(1) rotateX(0);
 }
 
-.image-card:hover {
-    transform: translateY(-20px) scale(1.05) rotateY(5deg);
-    box-shadow: 0 40px 100px rgba(0, 0, 0, 0.3);
-}
+
 
 .image-container {
     position: relative;
@@ -456,10 +444,7 @@ main {
     filter: brightness(0.9);
 }
 
-.image-card:hover .image-container img {
-    transform: scale(1.2) rotate(2deg);
-    filter: brightness(1.1);
-}
+
 
 .image-overlay {
     position: absolute;
@@ -474,10 +459,7 @@ main {
     transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.image-card:hover .image-overlay {
-    transform: translateY(0);
-    opacity: 1;
-}
+
 
 .image-content {
     padding: 3rem;
@@ -508,9 +490,7 @@ main {
     transition: padding-left 0.4s ease;
 }
 
-.image-card:hover .image-content p {
-    padding-left: 20px;
-}
+
 
 /* =========================================================
    DONATION BUTTON - مُعدّل بالكامل (ثابت)
@@ -724,11 +704,7 @@ main {
     transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
-.crypto-card:hover {
-    transform: translateY(-3px);
-    border-color: rgba(0, 122, 255, 0.35);
-    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
-}
+
 
 .crypto-info {
     display: flex;
